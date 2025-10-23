@@ -14,6 +14,7 @@
     "type": "project",
     "require": {
         "php": "^8.2",
+        "barryvdh/laravel-dompdf": "^3.1",
         "intervention/image-laravel": "^1.5",
         "laracasts/flash": "^3.2",
         "laravel/framework": "^12.0",
@@ -21,7 +22,9 @@
         "laravel/socialite": "^5.19",
         "laravel/tinker": "^2.10",
         "livewire/livewire": "^3.4",
+        "maatwebsite/excel": "^3.1",
         "nasirkhan/module-manager": "^3.0",
+        "pusher/pusher-php-server": "^7.2",
         "spatie/laravel-activitylog": "^4.10",
         "spatie/laravel-backup": "^9.2",
         "spatie/laravel-html": "^3.12",

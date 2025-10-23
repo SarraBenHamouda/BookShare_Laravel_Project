@@ -1,5 +1,5 @@
 <?php
-
+use App\Http\Controllers\Backend\ChartController;
 use App\Http\Controllers\Backend\BorrowRequestController;
 use App\Http\Controllers\Backend\TransactionController;
 use App\Http\Controllers\Backend\WishlistController;
@@ -102,6 +102,15 @@ Route::group([
     // Backend Dashboard
     Route::get('/', 'BackendController@index')->name('home');
     Route::get('dashboard', 'BackendController@index')->name('dashboard');
+
+     /*
+    |--------------------------------------------------------------------------
+    | Chart Routes
+    |--------------------------------------------------------------------------
+    */
+    Route::get('/chart', [ChartController::class, 'index'])->name('chart.index');
+    Route::get('/chart/export-pdf', [ChartController::class, 'exportPDF'])->name('chart.exportPDF');
+    Route::get('/chart/export-excel', [ChartController::class, 'exportExcel'])->name('chart.exportExcel');
 
     /*
     |--------------------------------------------------------------------------

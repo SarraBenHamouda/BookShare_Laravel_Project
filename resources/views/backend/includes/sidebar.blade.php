@@ -51,6 +51,13 @@ $notifications_latest = optional($notifications)->take(5);
                 @lang("Book Library")
             </a>
         </li>
+        <li class="nav-item">
+        <a class="nav-link" href="{{ route('backend.chart.index') }}">
+        <i class="nav-icon fa-solid fa-chart-pie"></i>
+        &nbsp;
+        @lang("Statistics / Charts")
+        </a>
+        </li>
 
 
         @php
